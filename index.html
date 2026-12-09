@@ -2,246 +2,308 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio Website</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Nursyazwani Izzati – Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&family=Figtree:wght@400;500;600&display=swap"
     />
   </head>
   <body>
     <header class="header">
-      <a href="#" class="logo"><span>Nursyazwani Izzati</span></a>
-
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-      </ul>
-
-      <i class="fa-solid fa-bars" id="menu-icon"></i>
-      <a
-        href="https://github.com/SyazwaniIzzati"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <button class="visit-btn">Visit Github</button>
-      </a>
+      <div class="wrap">
+        <a href="#" class="logo">Nursyazwani Izzati</a>
+        <ul class="nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+        <a
+          class="btn small"
+          href="https://github.com/SyazwaniIzzati"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub</a
+        >
+      </div>
     </header>
 
-    <section id="about" class="about">
-      <div class="about-container">
-        <img src="wani.jpg" alt="" />
-
-        <div class="info-box">
-          <div class="text">
-            <h3>Hi, I'm</h3>
+    <main>
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div>
+            <p class="hi">Hi, I’m</p>
             <h1>Nursyazwani Izzati</h1>
-            <span>Bachelor of Information Technology</span>
+            <p class="role">
+              Information Technology graduate with a passion for software
+              development, building practical solutions, and continuous
+              learning.
+            </p>
+            <div class="cta">
+              <a
+                class="btn primary"
+                href="Nursyazwani Izzati Binti Mohd Salehin (3).pdf"
+                download
+                >Download resume</a
+              >
+              <a
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://wa.me/60133899160?text=Hi%2C%20I%20just%20visited%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch%20with%20you."
+                >Message me</a
+              >
+            </div>
+            <div class="links">
+              <a
+                href="https://github.com/SyazwaniIzzati"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+              <a
+                href="https://www.linkedin.com/in/nursyazwani-izzati/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+            </div>
           </div>
-
-          <div class="btn-group">
-            <a href="Nursyazwani izzati resume.pdf" download class="btn"
-              >Download Resume</a
-            >
-            <a
-              href="https://wa.me/60133899160?text=Hi%2C%20I%20just%20visited%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch%20with%20you."
-              target="_blank"
-              class="btn"
-              >Contact</a
-            >
-          </div>
-
-          <div class="socials">
-            <a href="https://github.com/SyazwaniIzzati" target="_blank">
-              <i class="fa-brands fa-github"></i>
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/nursyazwani-izzati/"
-              target="_blank"
-            >
-              <i class="fa-brands fa-linkedin"></i>
-            </a>
+          <div class="portrait" aria-label="Portrait placeholder">
+            <img src="Syazwani.png" alt="Nursyazwani Izzati" />
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="experience" class="experience">
-      <h2 class="section-title">Experience</h2>
-
-      <div class="experience-info">
-        <div class="grid">
-          <div class="grid-card">
-            <i class="fa-solid fa-headphones"></i>
-            <span>Customer Services</span>
-            <h3>DayThree Business Solution SDN BHD</h3>
-            <p class="exp-date">6 January 2020 - 31 December 2020</p>
-            <p class="exp-desc">
-              Focused on outage solutions in TNB Careline, handling customer
-              inquiries and service requests professionally via calls. Provided
-              accurate information and effective solutions tailored to customer
-              needs. Ensured timely issue resolution and escalated cases when
-              necessary.
-            </p>
-          </div>
-
-          <div class="grid-card">
-            <i class="fa-solid fa-code"></i>
-            <span>Full Stack Web Developer (Industrial Training)</span>
-            <h3>Xenber SDN BHD</h3>
-            <p class="exp-date">17 September 2025 - 31 December 2025</p>
-            <p class="exp-desc">
-              Contributed to full-stack web development, enhancing frontend and
-              backend functionalities. Developed user-friendly interfaces to
-              improve usability and user experience. Updated system components
-              and fixed bugs to maintain stability. Optimized backend logic,
-              database interactions, and workflows for efficiency. Collaborated
-              with team members to ensure seamless integration between frontend
-              and backend components, resulting in a secure and efficient
-              system.
-            </p>
-          </div>
-
-          <div class="grid-card">
-            <i class="fa-solid fa-computer"></i>
-            <span>IT Analyst (Protege)</span>
-            <h3>Tenaga Nasional Berhad</h3>
-            <p class="exp-date">12 May 2026 - Present</p>
-            <p class="exp-desc">
-              Managed day-to-day system operations and support activities for
-              systems under the OTSOS (Operations) team. Assisted in
-              Vulnerability Assessment (VA) remediation activities by
-              identifying, tracking, and supporting the resolution of security
-              findings. Supported Cyber Security Risk Assessment (CSRA)
-              activities by coordinating securityrelated requirements and
-              documentation.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="projects">
-      <h2 class="section-title">Recent Projects</h2>
-
-      <div class="projects-grid">
-        <div class="projects-card">
-          <img src="Task.png" alt="" />
-          <h3>Task Management System</h3>
+      <section class="about" id="about">
+        <div class="wrap">
+          <h2 class="sec-title">About me</h2>
           <p>
-            Task Manager is a responsive to-do list web application designed to
-            help users organise their daily activities. Users can register and
-            log in securely, then manage their tasks by setting a title,
-            description, priority level (low, medium, high), scheduled time and
-            completion time.
+            I hold a Bachelor of Information Technology and enjoy turning
+            everyday needs into working web applications, from task lists to a
+            flower shop system. I have worked on both the frontend and backend,
+            and I now support system operations and security follow-ups at
+            Tenaga Nasional Berhad.
           </p>
-
-          <div class="btn-group">
-            <a
-              href="https://github.com/SyazwaniIzzati/test-syazwani.git"
-              target="_blank"
-              class="btn"
-              >Github</a
-            >
+          <div class="facts">
+            <span class="chip">Bachelor of Information Technology</span>
+            <span class="chip">Full-stack web development</span>
+            <span class="chip">Kuala Lumpur, Malaysia</span>
           </div>
         </div>
+      </section>
 
-        <div class="projects-card">
-          <img src="Nutripath.png" alt="" />
-          <h3>Nutripath</h3>
-          <p>
-            NutriPath is a web-based diet and exercise tracking system that
-            helps users monitor their daily health activities. Users can set
-            personal goals, track meals and workouts through a daily tracker,
-            and review their progress over time.
-          </p>
+      <section id="experience">
+        <div class="wrap">
+          <h2 class="sec-title">Experience</h2>
+          <ol class="timeline">
+            <li>
+              <span class="when"
+                >12 May 2026 – Present <span class="now">Current</span></span
+              >
+              <h3>IT Analyst (Protege)</h3>
+              <span class="org">Tenaga Nasional Berhad</span>
+              <p>
+                Manage day-to-day system operations and support with the OTSOS
+                (Operations) team. Coordinate Vulnerability Assessment
+                activities by reviewing reports and following up with teams
+                until findings are closed. Inspect TNB utility poles to assess
+                their condition and flag issues.
+              </p>
+            </li>
+            <li>
+              <span class="when">17 Sep 2025 – 31 Dec 2025</span>
+              <h3>Full Stack Web Developer (Industrial Training)</h3>
+              <span class="org">Xenber SDN BHD</span>
+              <p>
+                Improved frontend and backend features, built user-friendly
+                interfaces, fixed bugs and optimised backend logic, database
+                queries and workflows. Worked with the team to keep frontend and
+                backend integration secure and efficient.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-          <div class="btn-group">
-            <a
-              href="https://github.com/SyazwaniIzzati/nutripath.git"
-              target="_blank"
-              class="btn"
-              >Github</a
-            >
+      <section id="projects">
+        <div class="wrap">
+          <h2 class="sec-title">Recent projects</h2>
+
+          <article class="project">
+            <div class="shot s1">
+              <img src="Task.png" alt="Task Management System screenshot" />
+            </div>
+            <div>
+              <h3>Task Management System</h3>
+              <p>
+                A responsive to-do web app. Users register, log in securely, and
+                manage tasks with a title, description, priority (low, medium,
+                high), scheduled time and completion time.
+              </p>
+              <a
+                class="btn small"
+                href="https://github.com/SyazwaniIzzati/test-syazwani.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on GitHub</a
+              >
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="shot s2">
+              <img src="Nutripath.png" alt="NutriPath screenshot" />
+            </div>
+            <div>
+              <h3>NutriPath</h3>
+              <p>
+                A diet and exercise tracker. Users set personal goals, log meals
+                and workouts in a daily tracker, and review their progress over
+                time.
+              </p>
+              <a
+                class="btn small"
+                href="https://github.com/SyazwaniIzzati/nutripath.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on GitHub</a
+              >
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="shot s3">
+              <img src="RoSys.png" alt="RoSys screenshot" />
+            </div>
+            <div>
+              <h3>RoSys</h3>
+              <p>
+                A flower shop management system. Customers browse flowers,
+                order, pay and track their orders; admins manage flowers,
+                categories, inventory and payments. A custom bouquet feature
+                lets customers design bouquets and review design approvals.
+              </p>
+              <a
+                class="btn small"
+                href="https://github.com/SyazwaniIzzati/RoSys"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on GitHub</a
+              >
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="shot s4">
+              <img src="JobAPI.png" alt="Job Marketplace API screenshot" />
+            </div>
+            <div>
+              <h3>Job Marketplace API</h3>
+              <p>
+                A REST API built with C# and ASP.NET Core to create, filter and
+                close job postings and to submit and retrieve applications.
+                Layered architecture, documented with Swagger/OpenAPI and tested
+                with xUnit.
+              </p>
+              <div class="tags">
+                <span>C#</span><span>ASP.NET Core</span><span>xUnit</span>
+              </div>
+              <a
+                class="btn small"
+                href="https://github.com/SyazwaniIzzati/job-api"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on GitHub</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="wrap">
+          <h2 class="sec-title">Skills</h2>
+
+          <div class="skill-groups">
+            <div class="group">
+              <h3>Programming & Web Technologies</h3>
+              <ul>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>C#</li>
+                <li>Node.js</li>
+                <li>Laravel</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+
+            <div class="group">
+              <h3>Database Management</h3>
+              <ul>
+                <li>MySQL</li>
+                <li>SQL</li>
+                <li>SQLite</li>
+              </ul>
+            </div>
+
+            <div class="group">
+              <h3>Development Tools</h3>
+              <ul>
+                <li>Visual Studio Code</li>
+                <li>GitHub</li>
+                <li>Postman</li>
+              </ul>
+            </div>
+
+            <div class="group">
+              <h3>IT & Productivity Tools</h3>
+              <ul>
+                <li>Microsoft Excel</li>
+                <li>Microsoft Word</li>
+                <li>Microsoft PowerPoint</li>
+              </ul>
+            </div>
+
+            <div class="group">
+              <h3>Core Competencies</h3>
+              <ul>
+                <li>Analytical Thinking</li>
+                <li>Problem-Solving</li>
+                <li>System Monitoring</li>
+                <li>Documentation</li>
+                <li>Teamwork</li>
+              </ul>
+            </div>
+
+            <div class="group">
+              <h3>Languages</h3>
+              <ul>
+                <li>Bahasa Malaysia – Fluent</li>
+                <li>English – Intermediate</li>
+              </ul>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="skills" class="skills">
-      <h2 class="section-title">Skills</h2>
-
-      <div class="marquee">
-        <div class="marquee-track">
-          <div class="skill-badge">
-            <i class="fa-brands fa-html5"></i> HTML5
-          </div>
-          <div class="skill-badge"><i class="fa-brands fa-css"></i> CSS</div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-js"></i> JavaScript
-          </div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-bootstrap"></i> Bootstrap
-          </div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-vuejs"></i>Vue.js
-          </div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-typescript"></i>TypeScript
-          </div>
-          <div class="skill-badge"><i class="fa-brands fa-php"></i> PHP</div>
-          <div class="skill-badge">
-            <i class="fa-solid fa-database"></i> MySQL
-          </div>
-          <div class="skill-badge">
-            <i class="fa-solid fa-server"></i> Laravel
-          </div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-node-js"></i> Node.js
-          </div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-mdb"></i> MongoDB
-          </div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-github"></i> GitHub
-          </div>
-          <div class="skill-badge">
-            <i class="fa-solid fa-code"></i> VS Code
-          </div>
-          <div class="skill-badge"><i class="fa-brands fa-figma"></i>Figma</div>
-          <div class="skill-badge"><i class="fa-brands fa-canva"></i>Canva</div>
-          <div class="skill-badge">
-            <i class="fa-brands fa-postman"></i>Postman
-          </div>
-          <div class="skill-badge">
-            <i class="fa-solid fa-file-excel"></i>Microsoft Excel
-          </div>
-          <div class="skill-badge">
-            <i class="fa-solid fa-file-excel"></i> Microsoft Word
-          </div>
-          <div class="skill-badge">
-            <i class="fa-solid fa-file-powerpoint"></i>Power Point
-          </div>
-        </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
     <footer>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-         <li><a href="#skills">Skills</a></li>
-      </ul>
-
-      <div class="copyright">© All Rights Reserved | Nursyazwani Izzati</div>
+      <div class="wrap">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+        <div>© Nursyazwani Izzati. All rights reserved.</div>
+      </div>
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script src="script.js"></script>
   </body>
 </html>
